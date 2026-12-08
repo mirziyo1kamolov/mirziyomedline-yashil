@@ -1,0 +1,11 @@
+# Admin panel fixes
+- [x] Restore clinic images to project-hosted assets, resolve legacy admin photo URLs, and verify public image rendering.
+- [x] Render active advertisement and background videos from saved content.
+- [x] Fix shared photo/video upload flow and refresh public content after admin changes.
+- [x] Verify video CRUD, settings, lead status/note/delete, and all admin section reads; address confirmed failures.
+- [x] Run focused tests and browser checks.
+- [x] Link Telegram connection and add an admin-only inbox and reply action.
+- [x] Hide the bot link from the public site.
+- [x] Verify webhook rejects unsigned requests, bot connection works, and bot appears only in admin.
+- [ ] Register this project's receiving address — stable preview address returns 404; publish permission needed. Existing webhook still points to another project and was not changed.
+- [ ] Verify a real incoming message and reply after registration.

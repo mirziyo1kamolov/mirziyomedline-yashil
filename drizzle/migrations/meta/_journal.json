@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1792998767712,
+      "tag": "0000_clinic_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793001277884,
+      "tag": "0001_private_telegram_inbox",
+      "breakpoints": true
+    }
+  ]
+}
